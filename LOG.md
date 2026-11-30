@@ -2,6 +2,8 @@
 
 One line per session: what was done, what it produced, why.
 
+- 2026-11-30 — reissued the R15 plan with session counts: **3 sessions on each night** (Thursday T1/T2/T3 all two-leg, Friday F1/F2 single-leg and F3 two-leg). That is the physical maximum set by the 45-minute window, not a cap; the only cap is the per-match profit limit, and no match appears in two sessions on either night. Added line-open and placement times per session to the plan.
+
 - 2026-11-28 — recorded the stake rule, second attempt. The first one hard-coded 90 as if it were the house limit; it was only the user's example, and Duel and Empire give different limits that move match to match — there is no number in the repo any more. The rule is **per match, not per ticket**: a single allows `limit / (odds − 1)`, a combo allows the smallest of its legs' caps, so the **highest-odds leg binds and the rest add nothing** (1.90 / 1.77 / 1.85 at a hypothetical 90 allows 100.00, not 116.88 or 105.88). Ten legs can be combined; the top price still sets the stake. Spending a match's allowance retires it for other tickets on that site (24 Nov: the 1.90 leg was used up by the 72 ticket, so the 13 went in without it). `src/limits.py` computes the cap and the allowance a 65 stake needs (58.50 at 1.90, 50.05 at 1.77).
 
 - 2026-11-28 — corrected the ticket-count rule. A "max 2 tickets per night" line had been sitting in STATE.md since 2026-11-21 and I carried it into the R15 plan; the user says there is no such cap and the ledger agrees — 3 tickets on 24 and 25 Nov, 4 on 13, 19 and 20 Nov, 6 on 17 Nov. Removed from both. The real constraints are the 45-minute window, one settlement, and flat 65 + 65; how many windows get a ticket is the user's call.
