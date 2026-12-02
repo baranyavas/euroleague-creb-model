@@ -2,6 +2,8 @@
 
 One line per session: what was done, what it produced, why.
 
+- 2026-12-03 — match notes for the revised R15 (`reports/commentary_2026-12-03.md`). Graded each leg A/B: B means last season's h2h sits 8-9 above the model, so it needs model + 7.5 instead of +5. That leaves FEN-CZV and BAY-PRS conditional and the other five clean, which under the user's 'both legs must be reliable' rule makes T3 (RMA-BAR + VIR-PRT + BAS-MAC) the only playable session at the expected lines. Also recorded the session rules the user gave: no singles at all, a 2-leg window needs both legs, a 3-leg window needs at least two.
+
 - 2026-12-03 — fixture change confirmed against a refreshed schedule: **BAS-MAC moved from Friday 22:30 to Thursday 23:00**. Thursday is now seven games in sessions of 2 / 2 / 3, so the night carries a real 3-fold (RMA-BAR, VIR-PRT, BAS-MAC — the one window where the model and h2h agree on every leg). Friday is down to three games at 20:00 / 21:00 / 22:15, all single-only. Plan rewritten; the 4-leg calendar is unchanged with 15 Dec still first (its window is now 5 legs, not 6).
 
 - 2026-11-30 — reissued the R15 plan with session counts: **3 sessions on each night** (Thursday T1/T2/T3 all two-leg, Friday F1/F2 single-leg and F3 two-leg). That is the physical maximum set by the 45-minute window, not a cap; the only cap is the per-match profit limit, and no match appears in two sessions on either night. Added line-open and placement times per session to the plan.
