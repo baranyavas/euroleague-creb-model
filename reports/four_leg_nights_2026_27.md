@@ -7,19 +7,17 @@ that night. Only nights with **4+** can carry a 4-fold; a 3 is a
 
 ```
 date           R legs  window
-2026-11-24  14    3      19:00Z: BAY-MAC, VAL-PAN, ASV-MIL
-2026-11-25  14    3      19:15Z: OLY-HAP, BAS-EFE, RMA-ZAL
-2026-12-03  15    2      17:30Z: EFE-VAL, FEN-CZV
-2026-12-04  15    2      19:15Z: OLY-ASV, BAS-MAC
+2026-12-03  15    3      19:45Z: RMA-BAR, VIR-PRT, BAS-MAC
+2026-12-04  15    1      17:00Z: BJK-PAN
 2026-12-10  16    3      18:45Z: HAP-ASV, VAL-CZV, MIL-BAY
 2026-12-11  16    3      19:15Z: PAN-OLY, VIR-MAC, PRT-BAR
-2026-12-15  17    6  *** 19:15Z: FEN-HAP, VIR-ASV, VAL-DUB, RMA-BAY, PRS-OLY, MAC-ZAL
+2026-12-15  17    5  *** 19:15Z: FEN-HAP, VIR-ASV, VAL-DUB, RMA-BAY, PRS-OLY
 2026-12-16  17    2      19:15Z: PAN-CZV, BAS-BAR
 2026-12-17  18    3      19:00Z: FEN-MAC, ASV-DUB, RMA-VAL
 2026-12-18  18    4  *** 19:00Z: BAY-PAN, BAS-PRS, CZV-BJK, BAR-VIR
 2026-12-22  19    4  *** 18:45Z: HAP-PRT, BAY-OLY, ASV-BAR, VIR-RMA
 2026-12-23  19    3      19:00Z: CZV-BAS, MAC-EFE, MIL-PRS
-2026-12-29  20    3      19:30Z: BAS-VAL, PRT-ZAL, RMA-DUB
+2026-12-29  20    3      19:00Z: HAP-MAC, BAS-VAL, PRT-ZAL
 2026-12-30  20    4  *** 19:00Z: BAY-BJK, ASV-OLY, VIR-MIL, PRS-CZV
 2027-01-06  21    1      19:30Z: BAR-BJK
 2027-01-07  21    3      19:30Z: VAL-PRT, MIL-HAP, RMA-OLY
@@ -27,9 +25,10 @@ date           R legs  window
 2027-01-12  22    6  *** 19:00Z: ASV-ZAL, CZV-RMA, PAN-VAL, VIR-EFE, BAR-MIL, MAC-BAY
 2027-01-13  22    1      17:00Z: BJK-PRT
 2027-01-14  23    3      18:45Z: HAP-VAL, PAN-BAY, MIL-ASV
-2027-01-15  23    3      19:15Z: OLY-PRS, VIR-BAR, PRT-FEN
+2027-01-15  23    2      19:30Z: VIR-BAR, PRT-FEN
 2027-01-21  24    5  *** 19:00Z: VAL-ASV, BAY-MIL, RMA-MAC, PRT-OLY, PRS-BAS
 2027-01-22  24    2      17:30Z: EFE-DUB, ZAL-VIR
+2027-01-26  23    1      19:15Z: OLY-PRS
 2027-01-28  25    4  *** 19:00Z: BAY-VAL, OLY-MAC, VIR-PRS, BAS-ZAL
 2027-01-29  25    4  *** 19:00Z: ASV-HAP, PAN-EFE, BAR-DUB, MIL-PRT
 2027-02-02  26    5  *** 19:05Z: MAC-VIR, PAN-DUB, BAS-FEN, PRT-RMA, PRS-BJK
@@ -54,7 +53,7 @@ date           R legs  window
 2027-03-31  35    2      17:30Z: EFE-OLY, ZAL-HAP
 2027-04-01  35    4  *** 18:05Z: MAC-FEN, VAL-RMA, MIL-BJK, PRS-DUB
 2027-04-02  35    3      18:30Z: BAR-PAN, BAS-BAY, PRT-ASV
-2027-04-06  36    6  *** 18:30Z: VIR-VAL, BAS-ASV, CZV-PAN, RMA-MIL, PRS-EFE, BAR-BAY
+2027-04-06  36    6  *** 18:30Z: VIR-VAL, BAS-ASV, CZV-PAN, RMA-MIL, BAR-BAY, PRS-EFE
 2027-04-07  36    2      16:00Z: MAC-PRT, DUB-ZAL
 2027-04-08  37    6  *** 17:45Z: HAP-CZV, BAY-FEN, ASV-RMA, PAN-VIR, VAL-EFE, MIL-BAS
 2027-04-09  37    2      18:15Z: OLY-ZAL, PRT-DUB
@@ -62,11 +61,11 @@ date           R legs  window
 2027-04-16  38    2      18:15Z: OLY-VAL, BAR-PRT
 ```
 
-- upcoming nights: **53**
+- upcoming nights: **52**
 - 4-leg nights: **21**
-- 3-leg nights: **17**
-- 2-leg nights: **12**
-- 1-leg nights: **3**
+- 3-leg nights: **15**
+- 2-leg nights: **11**
+- 1-leg nights: **5**
 
 ## The 4-fold candidates
 
@@ -77,9 +76,8 @@ date           R legs  window
 - `19:30Z` VAL vs DUB
 - `19:45Z` RMA vs BAY
 - `19:45Z` PRS vs OLY
-- `20:00Z` MAC vs ZAL
 
-Window: 19:15Z – 20:00Z (45 min)
+Window: 19:15Z – 19:45Z (30 min)
 
 ### 2026-12-18 — round 18
 
@@ -250,10 +248,10 @@ Window: 18:05Z – 18:45Z (40 min)
 - `18:30Z` BAS vs ASV
 - `18:30Z` CZV vs PAN
 - `18:45Z` RMA vs MIL
-- `18:45Z` PRS vs EFE
 - `18:45Z` BAR vs BAY
+- `19:00Z` PRS vs EFE
 
-Window: 18:30Z – 18:45Z (15 min)
+Window: 18:30Z – 19:00Z (30 min)
 
 ### 2027-04-08 — round 37
 
