@@ -70,3 +70,14 @@ Not a new model. One change to the first stage, measured before it was applied:
 - The 25 November prices barely move (DUB 62.52 → 62.98, OLY 61.58 → 62.29,
   BAS 64.93 → 64.87, RMA 70.11 → 69.84), which is the intended property: this
   is a stability fix, not a re-pricing.
+
+## 2026-12-03 — offensive rebounds, where they already live
+
+- Volume: `missed_fg` (0.75 weight) already contains put-back attempts, so the
+  "ORB = extra possession = extra rebound" loop is inside the miss term.
+- Conversion: `reboppr_o` / `reboppr_d` per team, player-only.
+- Rejected: opponent-adjusted ORB (re-adds the team-rebound bucket), rate
+  shrinkage (MAE 6.17-6.23 vs 6.08), pregame-ORB-share slope (unstable).
+- Unpredictable remainder: high-ORB games land +1.28 above forecast, low-ORB
+  −1.82. That is the realisation component of the 6.19 MAE, not a missing
+  regressor.

@@ -163,6 +163,10 @@ sessions and the combo table; the card lands in
 - Recorded decisions: 50 games, 35 under / 9 over against the decision lines.
 - Recorded-forecast residuals (39): mean +1.38, MAE 5.76.
 - Retrospective backtest of the live pipeline: 139 games, MAE 6.19, bias -0.26, RMSE 7.69.
+- Under hit rate by cushion (backtest, 139 games): 4 → 72.7%, 5 → 77.7%, 6 → 80.6%, 7 → 83.5%, 8 → 86.3%.
+- The same cushion is worth more on a high forecast: at +6 the hit
+  rate is low 80%, mid 76%, high 85% (by forecast tercile), so high forecasts get the
+  wider band at the same line.
 - Rolling 3-round bias (rounds 12-14): +0.72.
 
 ## Coverage gap

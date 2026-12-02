@@ -74,3 +74,53 @@ up from another session.
 
 Three games at 20:00 / 21:00 / 22:15, no two inside one window, all expected at
 +6. With no singles allowed, Friday is a no-action night.
+
+## Line thresholds by confidence band
+
+Empirical, from the 139-game backtest, split by forecast tercile (low < 63.24,
+mid < 66.04, high above). `c` is the cushion the line gives over the model.
+
+Global hit rate: +4 72.7%, +5 77.7%, +6 80.6%, +7 83.5%, +8 86.3%.
+
+| game | model | band | orta 70% | yüksek 78% | çok yüksek 85% | expected |
+|---|---|---:|---:|---:|---:|---:|
+| EFE-VAL | 68.0 | high | 70.0 | 71.5 | **74.0** | 74.0 |
+| FEN-CZV | 65.2 | mid | 70.7 | 71.7 | 75.2 | 71.2 |
+| HAP-MIL | 62.0 | low | 66.0 | **67.0** | 70.5 | 68.0 |
+| BAY-PRS | 64.8 | mid | 70.3 | 71.3 | 74.8 | 70.8 |
+| RMA-BAR | 66.2 | high | 68.2 | 69.7 | **72.2** | 72.2 |
+| VIR-PRT | 67.1 | high | 69.1 | 70.6 | **73.1** | 73.1 |
+| BAS-MAC | 66.6 | high | 68.6 | 70.1 | **72.6** | 72.6 |
+
+A leg with last season's h2h far against the under (FEN-CZV 74.0, BAY-PRS 74.0)
+is moved **one band up**: it needs the 85% line, not the 78% one.
+
+At the expected opening that gives:
+
+- **T1** EFE-VAL at 74.0 is 85%; FEN-CZV at 71.2 is only 70% and needs 75.2 —
+  **no ticket**.
+- **T2** HAP-MIL at 68.0 is 78%; BAY-PRS at 70.8 is 70% and needs 74.8 —
+  **no ticket**.
+- **T3** all three land exactly on their 85% line — **3-fold**.
+
+## Offensive rebounds — already in the model
+
+Two places, and neither is a free parameter:
+
+1. **Volume.** The miss estimate is 0.75 × observed missed FG per game, and
+   observed misses already include the put-back attempts that an offensive
+   rebound creates. The "an ORB is an extra possession is an extra rebound"
+   loop therefore sits inside the miss term, not outside it.
+2. **Conversion.** Stage 2 prices each team's own `reboppr_o` (ORB / own
+   misses) and `reboppr_d` (DRB / opponent misses), player-only.
+
+Tested and rejected: opponent-adjusted ORB (forces ORB+DRB = 1 and re-adds the
+team-rebound bucket), shrinking the rates (MAE 6.17-6.23 against 6.08), and a
+slope term on pregame ORB share (negative and unstable across the two halves).
+
+What is left is the part that cannot be known pregame: which night a team owns
+the glass. High-ORB games come in +1.28 above forecast on average, low-ORB games
+−1.82 — a three-point spread that is only visible after the fact. That is the
+3.37 of the 6.19 MAE. BAS-EFE on 25 Nov is the clean example: 13 offensive
+rebounds on 36 misses (0.361 against a 0.289 season rate) — +6.2 c-reb of pure
+realisation, and the ticket lost by 1.5.

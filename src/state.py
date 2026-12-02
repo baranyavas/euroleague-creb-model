@@ -27,6 +27,35 @@ def season_line(games: list[dict]) -> str:
     )
 
 
+def hit_rate_lines(bt: list[dict]) -> list[str]:
+    """Empirical hit rate of an under at a given cushion, from the backtest."""
+    if not bt:
+        return []
+    res = sorted(float(r["residual"]) for r in bt if r.get("residual"))
+    if not res:
+        return []
+    n = len(res)
+    pts = {c: 100 * sum(1 for x in res if x < c) / n for c in (4, 5, 6, 7, 8)}
+    body = ", ".join(f"{c} → {v:.1f}%" for c, v in pts.items())
+
+    # the same cushion is worth more when the forecast is high
+    ordered = sorted((r for r in bt if r.get("residual")),
+                     key=lambda r: float(r["forecast"]))
+    k = len(ordered) // 3
+    parts = []
+    for label, sub in (("low", ordered[:k]), ("mid", ordered[k:2 * k]),
+                       ("high", ordered[2 * k:])):
+        hit = 100 * sum(1 for r in sub if float(r["residual"]) < 6) / len(sub)
+        parts.append(f"{label} {hit:.0f}%")
+    tercile = ", ".join(parts)
+
+    return [
+        f"- Under hit rate by cushion (backtest, {n} games): {body}.",
+        f"- The same cushion is worth more on a high forecast: at +6 the hit",
+        f"  rate is {tercile} (by forecast tercile), so high forecasts get the",
+        "  wider band at the same line.",
+    ]
+
 def main() -> None:
     games = _rows(config.DATA_PROC / "games.csv")
     base = [g for g in games if g["season"] == config.BASE_SEASON]
@@ -238,6 +267,7 @@ def main() -> None:
         f"{statistics.mean(abs(v) for v in resid):.2f}." if fc else
         "- Recorded-forecast residuals: none.",
         f"- Retrospective backtest of the live pipeline: {bt_line}.",
+        *hit_rate_lines(bt),
         f"- Rolling 3-round bias (rounds {roll_rounds}): {roll_bias:+.2f}."
         if roll_bias is not None else "- Rolling 3-round bias: n/a.",
         "",
