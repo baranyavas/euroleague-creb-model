@@ -81,3 +81,14 @@ Not a new model. One change to the first stage, measured before it was applied:
 - Unpredictable remainder: high-ORB games land +1.28 above forecast, low-ORB
   −1.82. That is the realisation component of the 6.19 MAE, not a missing
   regressor.
+
+## 2026-12-03 — h2h does not predict
+
+- `corr(h2h − forecast, residual) = −0.001` over the 126 backtest games with a
+  previous-season meeting.
+- Games with h2h 5+ above the model (n=8) landed at residual mean −1.13, i.e.
+  below forecast. The "h2h against the under" worry has no support.
+- The 10% h2h anchor inside `base_forecast` is therefore decorative: dropping
+  it moves MAE 6.13 → 6.11 and bias +0.26 → +0.10. Left in place for now,
+  candidate for the next pass.
+- Do not use h2h as a veto on a leg. Judge the cushion.

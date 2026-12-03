@@ -124,3 +124,31 @@ the glass. High-ORB games come in +1.28 above forecast on average, low-ORB games
 3.37 of the 6.19 MAE. BAS-EFE on 25 Nov is the clean example: 13 offensive
 rebounds on 36 misses (0.361 against a 0.289 season rate) — +6.2 c-reb of pure
 realisation, and the ticket lost by 1.5.
+
+## Lines received (19:45 and 21:00 sessions)
+
+| game | line | model | cushion | pooled hit | bucket hit | verdict |
+|---|---:|---:|---:|---:|---:|---|
+| EFE-VAL | 72.5 | 68.0 | **+4.54** | 75.5% | 78.7% | borderline |
+| FEN-CZV | 72.5 | 65.2 | **+7.26** | 85.6% | 80.4% | play |
+| HAP-MIL | 67.5 | 62.0 | **+5.46** | 79.1% | 80.4% | play |
+| BAY-PRS | 72.5 | 64.8 | **+7.69** | 85.6% | 80.4% | play |
+
+T1 (EFE-VAL + FEN-CZV) ≈ 64% joint, T2 (HAP-MIL + BAY-PRS) ≈ 66%.
+
+### The h2h veto is dead
+
+Tested on the 126 backtest games that have a previous-season meeting:
+
+- `corr(h2h − forecast, residual) = −0.001`
+- Games where h2h sits 5+ above the model (n=8): residual mean **−1.13**, i.e.
+  they came in *below* forecast, not above.
+- Games where h2h sits 5+ below the model (n=48): residual mean −0.92.
+
+So last season's head-to-head carries no information about the residual. The
+"one band up for an h2h-against leg" rule was my own invention and it is
+withdrawn: FEN-CZV and BAY-PRS are judged on cushion alone.
+
+For the record, removing the model's own 10% h2h anchor is roughly neutral
+(MAE 6.13 → 6.11, bias +0.26 → +0.10) — a candidate for the next model pass,
+not a change to make on a game day.
