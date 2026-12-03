@@ -2,6 +2,8 @@
 
 One line per session: what was done, what it produced, why.
 
+- 2026-12-03 — R15 closed: 248.83 staked, 607.39 back, **+358.56**. Six of seven unders landed, two of them by 0.5 (Hapoel 67 vs 67.5, Bayern-Paris 72 vs 72.5). The night turned on RMA-BAR: 79 c-reb, 82 missed shots at 154 possessions, +12.83 over the model, and it killed the 3-fold alone. BAS-MAC, the +2.91 leg nobody trusted, came in at 53 (−13.59). Both 2-folds won on all four legs. Ledger: 67 tickets, +6,068.59, ROI +175.6%. Full round now in `decisions_2026_27.csv` and the report in `reports/night_2026-12-03.md`.
+
 - 2026-12-03 — R15 night played and logged open: T1 (EFE-VAL 72.5 + FEN-CZV 72.5), T2 (HAP-MIL 67.5 + BAY-PRS 72.5) and T3 (VIR-PRT 74.5 + RMA-BAR 71.5 + BAS-MAC 69.5). Actual slips: T1 55.00 Duel + 23.48 Empire at 3.515, T2 75.32 Duel + 25.38 Empire at 3.292, T3 44.65 + 25.00 at 5.959 — 248.83 in total, not the 240 budget. On T3 I recommended the 2-fold because BAS-MAC came in at +2.91, under the +3 line; the user took the 3-fold as a deliberate risk. The Duel MAX of 75.32 on that ticket implies a ~$64 per-match limit, set by the 1.85 leg — the highest-price-binds rule in the wild.
 
 - 2026-12-03 — match notes for the revised R15 (`reports/commentary_2026-12-03.md`). Graded each leg A/B: B means last season's h2h sits 8-9 above the model, so it needs model + 7.5 instead of +5. That leaves FEN-CZV and BAY-PRS conditional and the other five clean, which under the user's 'both legs must be reliable' rule makes T3 (RMA-BAR + VIR-PRT + BAS-MAC) the only playable session at the expected lines. Also recorded the session rules the user gave: no singles at all, a 2-leg window needs both legs, a 3-leg window needs at least two.

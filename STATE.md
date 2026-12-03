@@ -158,10 +158,10 @@ sessions and the combo table; the card lands in
 ## Snapshot
 
 - 2025-26 baseline: 380 games, mean 62.00, median 61, sd 7.55, mean missed FG 67.54, reboppr-t 0.918.
-- 2026-27 to date: 140 games, mean 64.06, median 64, sd 8.01, mean missed FG 69.84, reboppr-t 0.917.
-- Last game in the dataset: 2026-11-25 (round 14), OLY-HAP 56 c-reb.
-- Recorded decisions: 50 games, 35 under / 9 over against the decision lines.
-- Recorded-forecast residuals (39): mean +1.38, MAE 5.76.
+- 2026-27 to date: 147 games, mean 64.14, median 64, sd 8.01, mean missed FG 69.91, reboppr-t 0.917.
+- Last game in the dataset: 2026-12-03 (round 15), VIR-PRT 66 c-reb.
+- Recorded decisions: 57 games, 41 under / 10 over against the decision lines.
+- Recorded-forecast residuals (46): mean +1.17, MAE 5.97.
 - Retrospective backtest of the live pipeline: 139 games, MAE 6.19, bias -0.26, RMSE 7.69.
 - Under hit rate by cushion (backtest, 139 games): 4 → 72.7%, 5 → 77.7%, 6 → 80.6%, 7 → 83.5%, 8 → 86.3%.
 - The same cushion is worth more on a high forecast: at +6 the hit

@@ -49,3 +49,10 @@ date,round,team_a,team_b,forecast,line,actual_recorded,result_recorded,source
 2026-11-25,14,OLY,HAP,61.58,70.5,,,card_2026-11-25
 2026-11-25,14,BAS,EFE,64.93,70.5,,,card_2026-11-25
 2026-11-25,14,RMA,ZAL,70.11,72.5,,,card_2026-11-25
+2026-12-03,15,EFE,VAL,67.96,72.5,64,under,plan_r15_2026-12
+2026-12-03,15,FEN,CZV,65.24,72.5,59,under,plan_r15_2026-12
+2026-12-03,15,HAP,MIL,62.04,67.5,67,under,plan_r15_2026-12
+2026-12-03,15,BAY,PRS,64.81,72.5,72,under,plan_r15_2026-12
+2026-12-03,15,RMA,BAR,66.17,71.5,79,over,plan_r15_2026-12
+2026-12-03,15,VIR,PRT,67.06,74.5,66,under,plan_r15_2026-12
+2026-12-03,15,BAS,MAC,66.59,69.5,53,under,plan_r15_2026-12
