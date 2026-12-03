@@ -60,9 +60,9 @@ B59,Empire,2026-11-24,,3-fold,5.952,24.90,148.22,won,"same 3-fold on the other s
 B60,?,2026-11-25,,single,0.000,90.00,0.00,lost,DUB-PRT under 70.5; actual 71 (nine rebounds in the last two minutes); site and price not stated
 B61,Duel,2026-11-25,21:55,2-fold,3.420,65.00,0.00,lost,"OLY-HAP U70.5 1.80 + BAS-EFE U70.5 1.90; OLY-HAP landed 56 (under by 14.5), BAS-EFE 72 (over by 1.5)"
 B62,Empire,2026-11-25,21:55,2-fold,3.420,32.00,0.00,lost,same 2-fold on the other site; split confirmed by user: 65 Duel + 32 Empire = 97
-B63,Duel,2026-12-03,19:50,2-fold,3.512,40.00,140.46,won,"T1: EFE-VAL U72.5 (+4.54) + FEN-CZV U72.5 (+7.26); 3.5115, 80 split 40/40 across sites; return 280.92"
-B64,Empire,2026-12-03,19:50,2-fold,3.512,40.00,140.46,won,"T1 same 2-fold on Empire; 3.5115, 40 of the 80 total; return 280.92 shared with B63"
-B65,Duel,2026-12-03,21:05,2-fold,3.292,45.00,0.00,open,"T2: HAP-MIL U67.5 (+5.46) + BAY-PRS U72.5 (+7.69); 90 by mistake (planned 80), split assumed 45/45"
-B66,Empire,2026-12-03,21:05,2-fold,3.292,45.00,0.00,open,"T2 same 2-fold on Empire; 90 total, split assumed 45/45"
-B67,Duel,2026-12-03,22:20,3-fold,5.959,35.00,0.00,open,"T3: VIR-PRT U74.5 1.77 (+7.44) + RMA-BAR U71.5 1.85 (+5.33) + BAS-MAC U69.5 1.82 (+2.91); 70 split 35/35; BAS-MAC below the +3 line, taken by the user as a deliberate risk"
-B68,Empire,2026-12-03,22:20,3-fold,5.959,35.00,0.00,open,T3 same 3-fold on Empire; 70 total across sites
+B63,Duel,2026-12-03,20:20,2-fold,3.515,55.00,193.33,won,"T1: EFE-VAL U72.5 1.90 (+4.54) + FEN-CZV U72.5 1.85 (+7.26); slip 20:20, ticket 2740324017272582758"
+B64,Empire,2026-12-03,20:18,2-fold,3.515,23.48,82.53,won,T1 same 2-fold on Empire; ticket 2740323571652923453
+B65,Duel,2026-12-03,21:06,2-fold,3.292,75.32,247.97,won,T2: HAP-MIL U67.5 1.86 (+5.46) + BAY-PRS U72.5 1.77 (+7.69); 75.32 was the MAX the 1.85 leg allowed; ticket 2740335719976321468
+B66,Empire,2026-12-03,21:05,2-fold,3.292,25.38,83.56,won,T2 same 2-fold on Empire; ticket 2740335550690013866
+B67,Duel,2026-12-03,22:04,3-fold,5.959,44.65,0.00,lost,"T3: VIR-PRT U74.5 1.77 + RMA-BAR U71.5 1.85 + BAS-MAC U69.5 1.82; RMA-BAR ran to 71+ with 6:46 left, leg lost; ticket 2740350354490192111"
+B68,Empire,2026-12-03,22:05,3-fold,5.959,25.00,0.00,lost,T3 same 3-fold on Empire; ticket 2740350557226066506

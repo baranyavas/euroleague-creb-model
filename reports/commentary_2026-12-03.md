@@ -169,4 +169,6 @@ The MAX button showed 75.32 on this ticket, and 75.32 × 0.85 = 64.02 — Duel's
 per-match profit limit here is about $64, set by the 1.85 leg, exactly the
 "highest price binds" rule.
 
-Night exposure: T1 80 + T2 90 + T3 70 = **240.00**.
+Night exposure from the slips: T1 55.00 Duel + 23.48 Empire, T2 75.32 Duel +
+25.38 Empire, T3 44.65 Duel + 25.00 Empire = **248.83**. The earlier 80/90/70
+was the budget, not the stakes.

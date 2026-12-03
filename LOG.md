@@ -2,7 +2,7 @@
 
 One line per session: what was done, what it produced, why.
 
-- 2026-12-03 — R15 night played and logged open: T1 (EFE-VAL 72.5 + FEN-CZV 72.5) 80, T2 (HAP-MIL 67.5 + BAY-PRS 72.5) 90 after a 90-instead-of-80 slip, T3 (VIR-PRT 74.5 + RMA-BAR 71.5 + BAS-MAC 69.5) 70 at 5.960. 240 staked, 417.20 if the 3-fold lands. On T3 I recommended the 2-fold because BAS-MAC came in at +2.91, under the +3 line; the user took the 3-fold as a deliberate risk. The Duel MAX of 75.32 on that ticket implies a ~$64 per-match limit, set by the 1.85 leg — the highest-price-binds rule in the wild.
+- 2026-12-03 — R15 night played and logged open: T1 (EFE-VAL 72.5 + FEN-CZV 72.5), T2 (HAP-MIL 67.5 + BAY-PRS 72.5) and T3 (VIR-PRT 74.5 + RMA-BAR 71.5 + BAS-MAC 69.5). Actual slips: T1 55.00 Duel + 23.48 Empire at 3.515, T2 75.32 Duel + 25.38 Empire at 3.292, T3 44.65 + 25.00 at 5.959 — 248.83 in total, not the 240 budget. On T3 I recommended the 2-fold because BAS-MAC came in at +2.91, under the +3 line; the user took the 3-fold as a deliberate risk. The Duel MAX of 75.32 on that ticket implies a ~$64 per-match limit, set by the 1.85 leg — the highest-price-binds rule in the wild.
 
 - 2026-12-03 — match notes for the revised R15 (`reports/commentary_2026-12-03.md`). Graded each leg A/B: B means last season's h2h sits 8-9 above the model, so it needs model + 7.5 instead of +5. That leaves FEN-CZV and BAY-PRS conditional and the other five clean, which under the user's 'both legs must be reliable' rule makes T3 (RMA-BAR + VIR-PRT + BAS-MAC) the only playable session at the expected lines. Also recorded the session rules the user gave: no singles at all, a 2-leg window needs both legs, a 3-leg window needs at least two.
 
