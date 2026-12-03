@@ -1,13 +1,13 @@
 # Bankroll — 2026-27
 
-Ledger: `data/bets_2026_27.csv` — 61 tickets, 2026-09-28 → 2026-11-25.
+Ledger: `data/bets_2026_27.csv` — 67 tickets, 2026-09-28 → 2026-12-03.
 
 Open tickets are excluded from every total below; they are listed at
 the end with their stake and what they would return.
 
 | | |
 |---|---:|
-| tickets | **61** settled |
+| tickets | **61** settled + 6 open |
 | won / lost | 36 / 25 |
 | staked | **3,207.91** |
 | returned | **8,917.94** |
@@ -98,3 +98,17 @@ E4 — iki site (65 + 65 $)    2026-11-11 .. 2026-11-25   27      64.4   90.00  
 ## Excluded (screenshots but not c-reb)
 
 - `2026-10-15` Empire single — Real Madrid total points U96.5, 30.00 staked, lost — a points bet that slipped into the slips; kept out of the ledger
+
+## Open tickets (not in the totals yet)
+
+```
+id   date        site    kind      odds   stake   if won
+B63  2026-12-03 Duel    2-fold   0.000   40.00     0.00
+B64  2026-12-03 Empire  2-fold   0.000   40.00     0.00
+B65  2026-12-03 Duel    2-fold   0.000   45.00     0.00
+B66  2026-12-03 Empire  2-fold   0.000   45.00     0.00
+B67  2026-12-03 Duel    3-fold   5.960   35.00   208.60
+B68  2026-12-03 Empire  3-fold   5.960   35.00   208.60
+```
+
+Open stake 240.00; if every leg wins 417.20 comes back.

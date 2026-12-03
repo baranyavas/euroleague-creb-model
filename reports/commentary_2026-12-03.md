@@ -152,3 +152,21 @@ withdrawn: FEN-CZV and BAY-PRS are judged on cushion alone.
 For the record, removing the model's own 10% h2h anchor is roughly neutral
 (MAE 6.13 → 6.11, bias +0.26 → +0.10) — a candidate for the next model pass,
 not a change to make on a game day.
+
+## T3 lines and the ticket taken
+
+| leg | line | model | cushion | band | verdict |
+|---|---:|---:|---:|---|---|
+| VIR-PRT | 74.5 | 67.1 | +7.44 | 86-94% | play |
+| RMA-BAR | 71.5 | 66.2 | +5.33 | 78-83% | play |
+| BAS-MAC | 69.5 | 66.6 | **+2.91** | 68-75% | below the +3 line |
+
+Recommendation was the 2-fold (VIR-PRT + RMA-BAR, 3.275, ~72%). The user took
+the 3-fold anyway at 5.960, 70 total, as an explicit risk on the thin leg. Both
+shapes are logged: B67/B68 are the 3-fold, 35 each.
+
+The MAX button showed 75.32 on this ticket, and 75.32 × 0.85 = 64.02 — Duel's
+per-match profit limit here is about $64, set by the 1.85 leg, exactly the
+"highest price binds" rule.
+
+Night exposure: T1 80 + T2 90 + T3 70 = **240.00**.
