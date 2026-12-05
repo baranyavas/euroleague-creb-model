@@ -12,6 +12,7 @@ decision record stays in `data/decision_registry.md`.
 | 12 | 10 | 6.63 | +4.70 | 64.3 | 69.0 |
 | 13 | 10 | 5.85 | -1.09 | 65.3 | 64.2 |
 | 14 | 10 | 4.81 | -1.46 | 65.1 | 63.6 |
+| 15 | 7 | 7.12 | +0.02 | 65.7 | 65.7 |
 | 2 | 10 | 7.99 | -3.08 | 63.7 | 60.6 |
 | 3 | 10 | 7.29 | +5.56 | 61.9 | 67.5 |
 | 4 | 10 | 5.99 | +1.25 | 64.4 | 65.7 |
@@ -21,6 +22,6 @@ decision record stays in `data/decision_registry.md`.
 | 8 | 10 | 5.69 | -1.38 | 64.7 | 63.3 |
 | 9 | 10 | 6.27 | -2.96 | 64.8 | 61.8 |
 
-**All 139 games: MAE 6.19, RMSE 7.69, bias -0.26.**
+**All 146 games: MAE 6.24, RMSE 7.72, bias -0.24.**
 
 Bias > 0 means the model was too low.
